@@ -1,0 +1,1 @@
+ALTER TABLE celulares ADD imagen_nombre VARCHAR(100);
